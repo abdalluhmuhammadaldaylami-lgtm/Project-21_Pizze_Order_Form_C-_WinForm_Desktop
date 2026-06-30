@@ -1,0 +1,11 @@
+F:\Cours_C#\Project_Pizza_C#\bin\Debug\Project_Pizza_C#.exe.config
+F:\Cours_C#\Project_Pizza_C#\bin\Debug\Project_Pizza_C#.exe
+F:\Cours_C#\Project_Pizza_C#\bin\Debug\Project_Pizza_C#.pdb
+F:\Cours_C#\Project_Pizza_C#\obj\Debug\Project_Pizza_C#.csproj.AssemblyReference.cache
+F:\Cours_C#\Project_Pizza_C#\obj\Debug\Project_Pizza_C_.Form1.resources
+F:\Cours_C#\Project_Pizza_C#\obj\Debug\Project_Pizza_C_.Properties.Resources.resources
+F:\Cours_C#\Project_Pizza_C#\obj\Debug\Project_Pizza_C#.csproj.GenerateResource.cache
+F:\Cours_C#\Project_Pizza_C#\obj\Debug\Project_Pizza_C#.csproj.CoreCompileInputs.cache
+F:\Cours_C#\Project_Pizza_C#\obj\Debug\Project_Pizza_C#.exe
+F:\Cours_C#\Project_Pizza_C#\obj\Debug\Project_Pizza_C#.pdb
+F:\Cours_C#\Project_Pizza_C#\obj\Debug\Project_Pizza_C#.exe.config
